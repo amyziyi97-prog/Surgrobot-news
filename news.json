@@ -1,6 +1,26 @@
 [
   {
     "date": "2026.12.04",
+    "cat": "policy",
+    "title": "浙江集中完成多台远程机器人手术，跨度从跨省到跨国、跨洲 - Sohu",
+    "body": "浙江集中完成多台远程机器人手术，跨度从跨省到跨国、跨洲 Sohu",
+    "src": "谷歌·远程手术",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQm84LWpkRlVNQkp3bTdWNTlKNkVyWWNGajZhMFVyb1Bsbk9vQkhwNkE1T2puQXBfSzc0V3JDUEd3LXR1LVcwUmtfbXlfc0lTMkNmNDlxTVVQanJMTjA5TGxwU2JJV3B3ZGhrQlZwTXg3SXdZM1d2eUFPa0k5VzRlQ2R4ZElQd2t0Z05DSw?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.04",
+    "cat": "market",
+    "title": "从温特图尔到伦敦：术锐以颠覆性原创技术践行全球微创外科新标准_行业动态 - 投资界",
+    "body": "从温特图尔到伦敦：术锐以颠覆性原创技术践行全球微创外科新标准_行业动态 投资界",
+    "src": "谷歌·手术机器人",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80QzBUenZtTjlZc3dZdmpqZVpmcVRIY2F0V2pUNlQxa2RsaE5IRmtmWldPbllFdkwzSm1oSXFFRDZoZjdobFpvMzNzS2hyQzlWM0RDVzh3cXo?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.04",
     "cat": "global",
     "title": "天智航骨科机器人过FDA进军美国市场 - Sohu",
     "body": "天智航骨科机器人过FDA进军美国市场 Sohu",
@@ -46,7 +66,7 @@
     "body": "广州红会医院引进骨科手术机器人 TDM",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdTdOZVpUbWZlbkZxU3YxOUZ2OF8xTmptOTdjWHJpdDJQRkVQM251aTF3YWdoSGhnek1QN2c2QXc5aDE2N2ZFX1FWenFuQjlKeG9IOFBnM3pvTm83S1d5R0hUWXBDOEdiXzBldVhFb0VsZVQ1Uk5UWWVuck14aTBMblhwN0JsUjdMS3VKY2tpRkF3UmxDZTdWQ2w4SUhfb0FJTTNLOA?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -56,7 +76,7 @@
     "body": "手术机器人行业深度：系列二：他山之石，直觉外科成长路径复盘 ByDrug",
     "src": "谷歌·达芬奇手术",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTnZXUkZ6YVlfTFgzSGpjTVB3clY0QW9FQXlKaFZrVzhwU0Y3UVRnWVBINENFZjJEUU9rbFZidTFOclc0VkswRHBkYlZxZVFleGtqbkxYNkQ4SUVybUtUSEY3ZlkyN19lY1FxWHpYeGhJcGV5a0FzTGU0eU05MEQ5LQ?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -66,7 +86,7 @@
     "body": "中银证券：手术机器人迈入“快速商业化”阶段 建议关注国产龙头企业 金融界",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBSi1jNGtSbmw0UWpzajFNaFhfMHE3dW1iU1FEX0EzU3VqXzFDcWxlV0JiVjB2N01kVml4Mk5SSVdWc1NhMF9wcnB1NG1xT0ZUOUZiTUIyaW5aSWhERFMzXzNIUnNDQ204M2pIRFF0MTdfRksx?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -76,7 +96,7 @@
     "body": "手术机器人渗透率不足5%，一场跨国合作折射出的行业难题 新浪财经",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CV2JBVU1QMk91aHhoXy1oMGJNY3kxZUZmS1o1ejF1RFRBTlNOM2xXT3VZZlFZRDE4VWJ5Q24tbFRXWVUtYURhejNEeURRUDRnaHB6UlJUZEdXNVR4S2I4OUllODVsWGhLNHRMOC15eW4tZ1hVdjhzTQ?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -86,7 +106,7 @@
     "body": "微创机器人-B：有关复牌状况的季度更新及继续暂停买卖 富途牛牛",
     "src": "谷歌·微创机器人",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0RCajFSX1RLVEMwY255SzdscmJjVmJPNjh4S3YyTzExZXR0Z3drLUlLVjZvaUlLbzlIbXZIcUVtam96by1vX1BzYk5venNVOWthd2lHTFg0bDBFZ2JZakMzRE11U2ZkRnVILU8ycTNEeDItMnJYNFFfNFQ1MWJ5WWkwTGViYXc0akdvN1JjeGxZNXlabzNpQUpwSEg3Y1lpQU1veHJDb1E?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -96,7 +116,7 @@
     "body": "恒生指数系列成份股变动：微创医疗(00853)等3股遭剔除 康诺亚-B(02162)等5股获纳入-证券之星 证券之星",
     "src": "谷歌·微创机器人",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UeUNBaEMwSXlaS2dtRWoxT25xYXRydjM2ZS0zWFdwTVRoNVlIODFRNDJQNTRyUlhoempXVlVGdEQtMU5LUEZhUDRnWkdPQ0d4QmVzMTlwazhhRy00eVE?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -106,7 +126,7 @@
     "body": "微创机器人股份继续暂停买卖，中期业绩初步公告延期刊发 金融界",
     "src": "谷歌·微创机器人",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfLUx4S2FOVHVDQzRYNWNnTmVzYjIySEhDWm5vcTZsRWQwc1daOWN3dmZoVkgxc2tpdzRtNEx0TWhHSE1JR1hRM2hOWlVVMUxpVEpWZVQ3NU5HbUlKN3JIb2xkUkxnV05mSHN2SFI5VVhrT3BS?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -116,7 +136,7 @@
     "body": "2026手术机器人行业深度报告：概况、现状及代表公司全梳理 发现报告",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KeDRkYUV6LWVyTGNkc3UyLVh1bEhqLUNxcGlhUWhzY0NoWU9FTjQ5SUVzbEhWYmJYSEF1VUdaaUVPT2RoeDhuRDFlRFUyWjJf?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -181,21 +201,21 @@
   },
   {
     "date": "2026.11.29",
-    "cat": "market",
-    "title": "XREAL AURA进入医疗现场：与HoloMedicine Robotics结合，用于机器人手术远程支持 - Sohu",
-    "body": "XREAL AURA进入医疗现场：与HoloMedicine Robotics结合，用于机器人手术远程支持 Sohu",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUpPVzlTRmxqZFdUbXR0OURjeU83NXRzeHpSbmdqd0hWbVRRbjBxRnpESFd4dy1oZ0M3YXVWQUpGc1Z3RFdQeTN3Tlk3dWJZenhkZlhVV3ZKV1FENDBxdG42cG9wVkNfR1JzS3FQMms2bXFpUDM4WVhxVEtNZk82YS16Y05sZ25F?oc=5",
+    "cat": "tech",
+    "title": "第五届甲状腺3D腔镜+机器人鹏城论坛举办 - 凤凰网",
+    "body": "第五届甲状腺3D腔镜+机器人鹏城论坛举办 凤凰网",
+    "src": "谷歌·腔镜机器人",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KVUF5MGZ6UkdhVmtaUElyRzh5QkhDbTdzS2pXZDhLelpad1RNS0UwMjYtMWo2VFMxby1rekJmZXJGcGg4ZUI5ZTNsTlM?oc=5",
     "isNew": false,
     "major": false
   },
   {
     "date": "2026.11.29",
     "cat": "market",
-    "title": "第五届甲状腺3D腔镜+机器人鹏城论坛深圳举办 - 广东新闻",
-    "body": "第五届甲状腺3D腔镜+机器人鹏城论坛深圳举办 广东新闻",
+    "title": "XREAL AURA进入医疗现场：与HoloMedicine Robotics结合，用于机器人手术远程支持 - Sohu",
+    "body": "XREAL AURA进入医疗现场：与HoloMedicine Robotics结合，用于机器人手术远程支持 Sohu",
     "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TdzYxQzFac05QOTFvYkMwWTdHeklnT0Qxdm10TVo0R2FOalF4TmhIdFA2dEkwRzVqNUhDa1hTNEZBUTlaaTlTVDhnclZEZmhPdHdNb3o2MGxpeUdNcUVscUpYV2M1b2N1eUo0?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUpPVzlTRmxqZFdUbXR0OURjeU83NXRzeHpSbmdqd0hWbVRRbjBxRnpESFd4dy1oZ0M3YXVWQUpGc1Z3RFdQeTN3Tlk3dWJZenhkZlhVV3ZKV1FENDBxdG42cG9wVkNfR1JzS3FQMms2bXFpUDM4WVhxVEtNZk82YS16Y05sZ25F?oc=5",
     "isNew": false,
     "major": false
   },
@@ -376,6 +396,16 @@
     "body": "北京累计获批45个医用手术机器人注册证 观点网",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BVFBkSHA1c3NCQ2ZhbjV6Y1FLNk96Smw2bEkwRUdhRFRPQUphRGVUVzE3UU9aWk96MGVWRDk0T21Oc0N4ZlpMVy1tTG9uRG5oZ2ZwcXI0R0VnN2dILVpXa1BR?oc=5",
+    "isNew": false,
+    "major": false
+  },
+  {
+    "date": "2026.11.25",
+    "cat": "market",
+    "title": "不用跑外地！广西这家医院引进达芬奇手术机器人，创伤更小、恢复更快 - 凤凰网",
+    "body": "不用跑外地！广西这家医院引进达芬奇手术机器人，创伤更小、恢复更快 凤凰网",
+    "src": "谷歌·达芬奇手术",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWMHh4Q08zVTUyRHpSdWZqblZCMlo1Ulo2QXVGYW9qLXd0UXZmcnFrQ29saGJGakhBb1NVV1Fmc2FncGlTd1YtbDAzODE?oc=5",
     "isNew": false,
     "major": false
   },
@@ -1011,6 +1041,16 @@
   },
   {
     "date": "2026.11.10",
+    "cat": "market",
+    "title": "直观复星举办达芬奇服务中国20周年庆典 共话机器人外科价值与未来 - 人民政协网",
+    "body": "直观复星举办达芬奇服务中国20周年庆典 共话机器人外科价值与未来 人民政协网",
+    "src": "谷歌·达芬奇手术",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yN0xOYllFRWxRTFhrSV9yQS1DeFVHMVZGLU1HeWczcWhablhJTndsTWsxMWF4R19xT3dKREUzd0VmOFBvQWJycnVtZUhKeFBRU1IxZVJwLTI0c2JRY3FsS2Q2T2I1NS1p?oc=5",
+    "isNew": false,
+    "major": false
+  },
+  {
+    "date": "2026.11.10",
     "cat": "tech",
     "title": "中国首展！最新一代达芬奇手术机器人亮相进博会，“手感”不同以往 - 凤凰网",
     "body": "中国首展！最新一代达芬奇手术机器人亮相进博会，“手感”不同以往 凤凰网",
@@ -1161,16 +1201,6 @@
   },
   {
     "date": "2026.11.07",
-    "cat": "market",
-    "title": "直观复星举办达芬奇服务中国20周年庆典 共话机器人外科价值与未来 - 京报网",
-    "body": "直观复星举办达芬奇服务中国20周年庆典 共话机器人外科价值与未来 京报网",
-    "src": "谷歌·达芬奇手术",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UVnBtbDdZemQyaFkyUlZlYzQ2YTRralJ2bFBLbXJYaDQ3djl5WGlLMHRGeUxNamZ1ZkoxajNJQ2RVT3JQdXhQbUFxZWxtOGJkTTA1cnBjZDEzM2QtZVE?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.07",
     "cat": "tech",
     "title": "光学超声成像经机器人支气管镜递送用于经支气管肺活检引导的可行性研究 - 生物通",
     "body": "光学超声成像经机器人支气管镜递送用于经支气管肺活检引导的可行性研究 生物通",
@@ -1296,66 +1326,6 @@
     "body": "国产单孔机器人完成全球首例远程经肛直肠癌根治术 中国科技网",
     "src": "谷歌·单孔机器人",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qUWlkVnRFSERKSEFweVlDLTJoTDBLckhWS3lhbFI5d21tRXQ0bHI5YkxmMGxrTlFPaER5SjZRZnBRNktSTjhtNXhqSkJmSG9tbUVSNXBUN1dOR3RGVnZOZUtDVWJDT21GbHl5aDMyOWg?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.04",
-    "cat": "market",
-    "title": "AI机器人周报：宇树G1人形机器人过热退赛，被抬下山；微创机器人董事长辞任；中兴否认出售手机业务传闻；智元上半年营收接近20亿元…_科技_i黑马 - iheima",
-    "body": "AI机器人周报：宇树G1人形机器人过热退赛，被抬下山；微创机器人董事长辞任；中兴否认出售手机业务传闻；智元上半年营收接近20亿元…_科技_i黑马 iheima",
-    "src": "谷歌·微创机器人",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ibEJXcU94YnJuVHNIcHNJdURzbUU2TXEwUDJWVlpzWEFFazFrYVJBeEljaXROdmFaUzl4TDBCWllVTEtfNXRRWnVSRXliN0NsR21B?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.04",
-    "cat": "company",
-    "title": "精锋医疗-B(02675.HK)10月28日回购999.10万港元，已连续2日回购 - 东方财富",
-    "body": "精锋医疗-B(02675.HK)10月28日回购999.10万港元，已连续2日回购 东方财富",
-    "src": "谷歌·精锋医疗",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YNFV2SmlmdGxUc3lNNU4zRlJ4MDY1aVBSNTE4ZVJQNVZwUG55VUpoRGFvY3NUWDJTcFdIT1NMTXR5N3c3MUUzb1hMT1NlcVlwNXZNUlR4dlBtUWlDWlB1VQ?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.04",
-    "cat": "market",
-    "title": "从靶向药到手术机器人，今年进博会哪些“首发首展”的前沿药械值得期待？ - ThePaper.cn",
-    "body": "从靶向药到手术机器人，今年进博会哪些“首发首展”的前沿药械值得期待？ ThePaper.cn",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QM2xYcWNQR19id3ptdFBfc2JBS2ltTDc4X1JqVVM2TmpXNEZaT1loWXE5U2xmYUdOZ3ZsZ1hDQm5wNWpkdjV1c1FLVFgwbFpLRFlSRmdGcXMzUXNKMlplQw?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.04",
-    "cat": "market",
-    "title": "机器人辅助与腹腔镜子宫切除术治疗Ⅰ期子宫内膜癌的真实世界因果中介分析：聚焦手术时间与住院时长 - 生物通",
-    "body": "机器人辅助与腹腔镜子宫切除术治疗Ⅰ期子宫内膜癌的真实世界因果中介分析：聚焦手术时间与住院时长 生物通",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrMDBUY0VQLUlhMmFRanpoLUdhS0R0SGpkX2NDNUdmVDZZYlQtVGlnc3pIdmZkUlhDZ01HZGFobklFU1JNT1p1Q0RYZzhGT2NLMWN5dW9NSHBZRFI5cVZlUkQ2TF9pNVRqbUUxaXVR?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.04",
-    "cat": "market",
-    "title": "机器人手术在外科培训中的双刃剑：德国年轻医师机器人辅助手术教学现状、参与缺失与结构化课程重构 - 生物通",
-    "body": "机器人手术在外科培训中的双刃剑：德国年轻医师机器人辅助手术教学现状、参与缺失与结构化课程重构 生物通",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YOVN2VnBId1BLeFREemQ0aE9wRmYtSk1EbkVRUDVRSDVUMm5VUXkxQ003eWc5d3V4QTlVcThyYmFJdWR4UHNPN0RMd2taYi1aX1d1UWZwb2drSGhfWHZjSXhoM09ZMWpHQkpuLXln?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.03",
-    "cat": "policy",
-    "title": "国产机器人助力完成美国首例远程手术，已在20多个国家创造历史 - Sohu",
-    "body": "国产机器人助力完成美国首例远程手术，已在20多个国家创造历史 Sohu",
-    "src": "谷歌·远程手术",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jX3hwNUZZWllDTkFDT2l1VWk2YzZIUk9VRWJybGJsN1BRMDl2b1VaZEN4QkxDMzNubmxjUFZ5TjBVWEttbHJHbTM0QW9mT3JzWmRN?oc=5",
     "isNew": false,
     "major": false
   }
