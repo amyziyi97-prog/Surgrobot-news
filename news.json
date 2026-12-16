@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026.12.16",
+    "cat": "policy",
+    "title": "一位身在顺化的教授远程操控着6348公里外的手术机器人。 - Vietnam.vn",
+    "body": "一位身在顺化的教授远程操控着6348公里外的手术机器人。 Vietnam.vn",
+    "src": "谷歌·远程手术",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFBGLTR3THVfRklsVjYyTWJTakZ6WkNfYzUzT1dodElHbkF0SHUzZW5sMDhtTmpGU3pGWTA2NUJtdmhyNGdwWGhFZW1JSkw5aEMydnR4aVJaUk5WWm9vOWRDM1RwSGZmYncwOVF1bENvbFhSTXBVN1RSc19GLVE1MlZyWmJjSXhJN3BvOQ?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.16",
+    "cat": "market",
+    "title": "【宁夏日报客户端】宁夏故事丨山海牵“医”线——石嘴山市首例机器人手术背后 - 福州大学",
+    "body": "【宁夏日报客户端】宁夏故事丨山海牵“医”线——石嘴山市首例机器人手术背后 福州大学",
+    "src": "谷歌·手术机器人",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93eURYTlFhQVdXZnZZYXUyOVgtTFdWSWpUQW1xRUwxVnltbEdyNDJybjg1dmFBYXUtTV9Dckx0cUk2LUtSRm9VNUJCYldrOUl0ZzJWYjR2NA?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.16",
+    "cat": "market",
+    "title": "【报告看点】香港工程院院士刘云辉受邀为2026 GBA-MEII作大会主旨报告——《具身智能与自主机器人手术》 - Sohu",
+    "body": "【报告看点】香港工程院院士刘云辉受邀为2026 GBA-MEII作大会主旨报告——《具身智能与自主机器人手术》 Sohu",
+    "src": "谷歌·手术机器人",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXZSejdOWTdwWU4wbW1vb1I2cm5WOGNEMUMtbHppSkJXMEVaUjZvTGlfMGplU1BXbUIwWmpLUXNscVppLURKTk5fMjVNdXRlclYwT21XZERyeEFRUEJ5UTNOR3NBSjRvQ2IzaTRFUG1FYWJfUGc2a1Z2bkhLZVNNMlBQSy00VzUw?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.16",
+    "cat": "market",
+    "title": "“十五五”大型医用设备规划出炉：新增配置4009台 手术机器人、放疗设备需求放量 - 21财经",
+    "body": "“十五五”大型医用设备规划出炉：新增配置4009台 手术机器人、放疗设备需求放量 21财经",
+    "src": "谷歌·手术机器人",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeW9VeFAxbEdKVkxpZ1Flby1oaldPRGpNeWdHRVJmNEUyakxRODB2cUllV1pDOFpCR2l0Tl9hRzF5dmdJcEFDZFR3QUNCRTdRZGluSk02MGdhZExfT2E5MDdHU2piQTJ5V0RWTTJySUpObUtmdTZDYXNDRWlCQllOQm9zdVRGWTIyckVidg?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
     "date": "2026.12.15",
     "cat": "company",
     "title": "微创机器人-B(02252.HK)接获复牌指引 - Sohu",
@@ -231,6 +271,16 @@
   },
   {
     "date": "2026.12.10",
+    "cat": "tech",
+    "title": "港股异动 | 精锋医疗-B涨近4% 精锋单孔机器人首次实现跨洲际远程手术 - QQ News",
+    "body": "港股异动 | 精锋医疗-B涨近4% 精锋单孔机器人首次实现跨洲际远程手术 QQ News",
+    "src": "谷歌·远程手术",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ib0hSRUtYX1YxU09hTE5RaDBPa3NGRU9xdGhyRTg4Vlp1SkFiQ1NKeUFZQ0twNFhST3FKeXJOZWdsWVNTMHJ1aVZtWXpEV1pNTnJZa3RB?oc=5",
+    "isNew": false,
+    "major": false
+  },
+  {
+    "date": "2026.12.10",
     "cat": "company",
     "title": "[风险]港股通创新药医疗ETF富国 (159506): 富国基金管理有限公司关于旗下基金持有的微创医疗 - 中财网",
     "body": "[风险]港股通创新药医疗ETF富国 (159506): 富国基金管理有限公司关于旗下基金持有的微创医疗 中财网",
@@ -281,16 +331,6 @@
   },
   {
     "date": "2026.12.10",
-    "cat": "tech",
-    "title": "港股异动 | 精锋医疗-B(02675)涨近4% 精锋®单孔机器人首次实现跨洲际远程手术 - 凤凰网",
-    "body": "港股异动 | 精锋医疗-B(02675)涨近4% 精锋®单孔机器人首次实现跨洲际远程手术 凤凰网",
-    "src": "谷歌·精锋医疗",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IY01uWm5CTk9JcFJDb0IwU1ZiOTlBbmNaTUpBcVh0RjVUVV8xajlpS1VqMnpvWWdWNzVGNEVDbWk1eDBYNWZic1dwNFU?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.12.10",
     "cat": "market",
     "title": "“想哪怕早一天接受手术……”机器人手术费令焦急患者落泪 - 매일경제",
     "body": "“想哪怕早一天接受手术……”机器人手术费令焦急患者落泪 매일경제",
@@ -326,6 +366,16 @@
     "body": "中国手术机器人在意大利上岗 新浪网",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yZzNibDZKVDF5MzN0NjVsZEVvQUo2Qzg3amE2bEw4U0FpVVdpdWJBSjRPdDZocGMwRElfaFJOZ1MxdXBMajFydUk5cVZ2TlB1V0dYajhQSXFjT2xSN2lTcW1zRGJlaEtSSGNXeHIxTjhFdw?oc=5",
+    "isNew": false,
+    "major": false
+  },
+  {
+    "date": "2026.12.08",
+    "cat": "company",
+    "title": "精锋医疗-B（02675.HK）12月8日收盘跌1.59%，主力资金净流入15万港元-证券之星 - 证券之星",
+    "body": "精锋医疗-B（02675.HK）12月8日收盘跌1.59%，主力资金净流入15万港元-证券之星 证券之星",
+    "src": "谷歌·精锋医疗",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ETFNpcWVwLXF4Q0RsUU1SNmpWMjd5OGkzZFRDa3JnaHE4bmZnTVVpY3JvRURaWC1Ia1gyRW5hQTQ5NTNjdTlHUUlqakU3dDVEd1ZyS2pRM1Y2eWNxeEE?oc=5",
     "isNew": false,
     "major": false
   },
@@ -1001,16 +1051,6 @@
   },
   {
     "date": "2026.11.23",
-    "cat": "company",
-    "title": "精锋医疗-B（02675.HK）11月23日收盘涨1.19%，主力资金净流出14.66万港元-证券之星 - 证券之星",
-    "body": "精锋医疗-B（02675.HK）11月23日收盘涨1.19%，主力资金净流出14.66万港元-证券之星 证券之星",
-    "src": "谷歌·腔镜机器人",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12U0JWMlV2WS1LbjZHZTNSTHNyLVNBcE9fN1FiMXBfREtLZUFhT2huX3ZtMTAwTFIxdjFBNG0wV3QwUXR3OVlUVGdVWnVNNHRBMW9qVWRYal9QX293Q1E?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.23",
     "cat": "market",
     "title": "葡萄牙一家医院成功实施首例机器人手术 - The Portugal News",
     "body": "葡萄牙一家医院成功实施首例机器人手术 The Portugal News",
@@ -1166,36 +1206,6 @@
     "body": "远程手术离基层医院还有多远？ Sohu",
     "src": "谷歌·远程手术",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vS3JEUjZTSk05ejVZTkVxbzJSc0ljZ2QtVkRPRUxEa3F6NTE5TnFwb3laYms1Rm5VQjhTbkRJUWYzQk9ZU1VhMTJfRUdBYmJIUnRVQVNB?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.18",
-    "cat": "market",
-    "title": "男子怕术后尿失禁迟迟不敢手术 达芬奇机器人助力前列腺癌根治 - 央广网",
-    "body": "男子怕术后尿失禁迟迟不敢手术 达芬奇机器人助力前列腺癌根治 央广网",
-    "src": "谷歌·达芬奇手术",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KUFpWUDZvT1NUZXVBUWNDaEw2UGNkdXczdmJPSkI2cEJNc3B3ZVJIUW9wYURWZFFJUkZ5VF9vNW5idmNFNW9YdFR2YlBiaW5veUZXUnI3WVUtWDhnUFN2U3czRVRNX3hEYTRqU21pYw?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.18",
-    "cat": "market",
-    "title": "手术机器人IPO火了，术锐一年只卖11台 - 凤凰网财经",
-    "body": "手术机器人IPO火了，术锐一年只卖11台 凤凰网财经",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2bzFSMy1ZbmJqNEEzX05Sc3BtZ19RdnZhc1V1TEVQLXM3aXZLOWE1QkRNX21YcS1ObTJmY0o0YUZ6TzA2M3hfUGRHVzA5Z0k2?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.18",
-    "cat": "tech",
-    "title": "精锋单孔机器人完成欧洲胸外科首次临床应用 - 新浪财经",
-    "body": "精锋单孔机器人完成欧洲胸外科首次临床应用 新浪财经",
-    "src": "谷歌·单孔机器人",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tcWdYNmZ6cklsZzhfR2doWnpvdUxCTEQtdXRyUDREVTdqWkprWHp6NWVRZUstUzhTUDZhZG5qc2hlN0pkUjZKMzJwR1hBTHphbWd1MGRnQTU0eFZqMGFhRklxbDRXWGEzMXZURm14aDlLeGFPd3FXYQ?oc=5",
     "isNew": false,
     "major": false
   }
