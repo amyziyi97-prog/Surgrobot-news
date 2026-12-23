@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026.12.23",
+    "cat": "market",
+    "title": "医药生物行业周报（26年第51周）：“十五五”大型医用设备配置规划发布，手术机器人配置证扩容 - ByDrug",
+    "body": "医药生物行业周报（26年第51周）：“十五五”大型医用设备配置规划发布，手术机器人配置证扩容 ByDrug",
+    "src": "谷歌·手术机器人",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSllESWt4cHJ0WnhIOHpuSzdHTlVQVFp0MWd3RlRKMWtzNm90NTFPcWxDeHkyV2xDMDl4em84T05URzh4YzFPbC1ubXhleG0zWjJNSkpjVEEyQTU2VEhWVVJaYV9RTHRlcUhZN3Z0clhoRTM1bWU2X3FSVFBISDlxdQ?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
     "date": "2026.12.22",
     "cat": "company",
     "title": "微创医疗的分拆梦与租赁的枷锁 - 新浪财经_金融信息服务商",
@@ -71,6 +81,16 @@
   },
   {
     "date": "2026.12.20",
+    "cat": "market",
+    "title": "达芬奇手术机器人科普，医生控制台远程操控机械臂完成微创手术 - QQ News",
+    "body": "达芬奇手术机器人科普，医生控制台远程操控机械臂完成微创手术 QQ News",
+    "src": "谷歌·达芬奇手术",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YSkwtb1ZRWUxIZEhOSUFrRjV1dWg2RmpiOV9ndUh0YlBjbWZoN1ZlQ0RIZE4tcGJBYV9iazNzdW1ZY3BEa21wOWZFLTFidm5qekNrVnhn?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.20",
     "cat": "company",
     "title": "五年前租约牵出关联疑云，微创医疗距除牌大限仅剩一年多 - 搜狐网",
     "body": "五年前租约牵出关联疑云，微创医疗距除牌大限仅剩一年多 搜狐网",
@@ -116,7 +136,7 @@
     "body": "精锋医疗-B（02675.HK）：12月18日南向资金增持1.18万股 Sohu",
     "src": "谷歌·精锋医疗",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82WlVVOUJjZTZINXZDWG1ZQ19QNzZDUWhBNkI4OEVHck5ITDcxaVFJSUZrT1VPUEV5M2hTbnJ2RVVMRWFFYjIwZWtYYW9vaUxpU0wycVRn?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -126,7 +146,7 @@
     "body": "精锋医疗-B(02675)_精锋医疗-B怎么样 - 热门讨论 雪球",
     "src": "谷歌·精锋医疗",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CUlVXeXNhU3VDSUFGNVR5MmxIWWhZNkMzNUU1VGFHbVZFS1Y5TmxTZE9NYXRrTl9CbTAxcFRtWTVtZ1Z5Z1lQX25qbw?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -136,7 +156,7 @@
     "body": "手术机器人、庭院机器人将同台亮相 重庆大学40项成果参展科交会 www.cqcb.com",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOV1BpVktmTUduNGhQWDBLcjBqYUo0b0UxRGpfV2dSVWpUUVIteF9vcFI1M3hQUkd3ZldvZkRtLWx2dWlPWEN6MnZnVENyRlpKa1g4Z1I0S29FTkdZMzZYenNn?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -146,7 +166,7 @@
     "body": "关于微创医疗退通的一点思考（4）——国资会怎么救微创？ 雪球",
     "src": "谷歌·微创机器人",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xVktVS20xaVNlVTZoZC1ZM0ludzhheUhoUkpxbjYxZVlKNDhzWk5XTEJVTUtYZnFlcDhpTWZWN2JfZ2s5eTRfMFBjbnJBOENsZjhUTUpR?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -156,7 +176,7 @@
     "body": "【报告看点】国家级领军人才张送根受邀为2026 GBA-MEII作大会平行论坛六专题报告——《AI重构手术治疗-骨科手术机器人医工融合创新实践》 Sohu",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUzM4amhTMk8tWGF4UFNZaU93Qmg2ajZYUTkxNE9SQXRabVdnaVBMWElvb0wtQkF0QmpaM0ptSTBLYWcyVXp2T2h1SzUwU0ZZTXJUU1RvN2lBZ0I4SUh1NjNHQm1vVS1OSlNkSnl2VWQ1Z2V4YmFKQW94U0tOSVJwX2dqdl9aeFRx?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -166,7 +186,7 @@
     "body": "手术机器人赛道，“卖水人”登场 动脉网",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwLVpyV3FlZ3JiXy1YdVplSFY5Q2ZLUktpOTBWbjdrNGJpUFluVXIyWVJxR0ZlcThtSWdwUkljQ3JpM1VPWkZj?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -176,7 +196,7 @@
     "body": "广州红会医院引进骨科手术机器人 澳門廣播電視股份有限公司",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sM0Fqa245cmdRZFhNWmRvUFZINWJpVzhIQV9jXzZxc1lMZFZQZkcyZ1BWYXdpQ21KNVFsWmtSQ3VDZW14ZnI3Y1d3OEpwc09ESjBSQ2JMZVlWaFdiSVJxNQ?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -186,7 +206,7 @@
     "body": "【荔枝新闻】跨越2400公里“手感”不失真！东南大学牵头的国产腔镜手术机器人关键技术临床转化首试成功 东大新闻网",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zUEo3Rlo3elpyQVBGYW1iU2F3MV9jOGVPVGVfRUpZUXRxdmd5SnpHb0hzNjF2NTQ2cnhscUZPeHR0cjVfazJGa3lqaklheUlRMFF6RER0T1YxbnBfMVp6dUQ3bDY4dw?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -196,7 +216,7 @@
     "body": "3单IPO终止，哈工大系手术机器人没能走上资本市场舞台 凤凰网财经",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMSHhZYUdXSm1pR1UtdHh5YXlaZGJXRVhGcm9vUHdvUFVnM1Z4bVlXeENwNkNwRUw4ZER0d3dRV21XTXh0WnZYejhnUEkxbXhI?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -206,7 +226,7 @@
     "body": "新签9国代理商！龙江造手术机器人“朋友圈”持续扩容 黑龙江日报",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GY2FvdC1wMmtYTTRHWHE5UXE1UzlEcmN1V0dRUnNQdXdZNkpjcEwxcDZGYXpDX2NlSThjb0JYd3A5LWZoYnVDVkctWDluc3Y5V1ZHOURhTm1LSkJfZDlsWWwtNnpsRXpCb0E?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -216,7 +236,7 @@
     "body": "微创机器人-B(02252)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
     "src": "谷歌·微创机器人",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44X05ra2ZoemhKbFlUMTNtRUQ4T3BwVFpLOXpzZlR2WnhpY1pvNTFHbG0tckNXVW5QN3pQa0N2aS1aRFhtTm9LR2FLOEpaeHk2Xy00RDFmRGdfS1BXU0t1RmRLZ0g?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -224,8 +244,8 @@
     "cat": "company",
     "title": "精锋医疗-B早盘涨超6% 机构看好公司全年净利润有望实现扭亏为盈 - 新浪财经_金融信息服务商",
     "body": "精锋医疗-B早盘涨超6% 机构看好公司全年净利润有望实现扭亏为盈 新浪财经_金融信息服务商",
-    "src": "谷歌·腔镜机器人",
-    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOT1kyUkt3RUdPNFNtWmJxdzhDeFNmcDhabmhHSjhWVEJxem1GSnZQNjA3YWNXcHBNcHBrbGNjZzZwMXZTMmxIbm1zbzZIeXlMczdXRS1UQUhiU05sV3ZHaEMxT2ItWDBYNWFZQmJlRGt4QUpHMjVQcl9CWjBmdGFTRHVxdS10QXVBYUNxbC1pb3lQQjlsWkl5a1lRUHp5MHllb090ZEF3N21pQTRjZTNGWXZYc2oxdWlqbERieG5aX0g0WENoMWpRbVBlcEs3R3pzSHNVWG1VRUlLXzB2bUxSVzQtTVRJNXUyWVJkNzFrRDhaa3VwVHdZaEpoWXYySjFLY0V2WkxnSUZtdjlPQ1k1UGEtSGNEYlJXaTVpZkdSMzZnTHhyaDZSWE1za1EyQ0Q3OXppanIwaUNwVnh6ME9qQVR6NU9MWFBNeXEyeEVGc09Qc1BSa2J6YUdMQVlES0k?oc=5",
+    "src": "谷歌·精锋医疗",
+    "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOQUU4RXpVT2lUMlBBVHZ4ODYzdjVnN0Ffd3hQSGlWVHdNUm9qYlNTWlJYM1BILXBfZjVMQzNWd2xtcHhYSl90Z1Q3VFJ3SWx6VE12MmhyOE5mdDQ0WlAyemtGU2VNLVltZjk0OGdVZVR5SU4yajlPTFZKcEtfVVpqZzdlVWpwOGhpOGNsZDZnU1BHUTd2R0s2d3ZqODdMVmdWanVXNkNRck50alp0ZDlmYm1nU1JRZW9kejBhMi1RY09MMFlCN0dnYk1JUGJZMHJNQlRpSGRlcl8zRWtCWVU0ZWc0cm5TazgxT2tsdU41cGExNVFDWGMzTG15MjJDVWt1dURQNGZFT2k4NW5pZDdKRzJjTndyd0FDZjBDVGx6MDVWSXFVN0VTWnAta2VXTTF1ZUxDNGxIWTRNX0RBY05hMEV1ZHhETE0tTE9OemdUVVpvc2k4RkVvWk1tT1hqemtackNFY0ktaS1STlJ5SVpYOHlSWkg5WlFTMEJZM0dSOG1YTVRBc2c?oc=5",
     "isNew": false,
     "major": false
   },
@@ -432,20 +452,20 @@
   {
     "date": "2026.12.15",
     "cat": "company",
-    "title": "微创机器人-B(02252.HK)接获复牌指引-证券之星 - 证券之星",
-    "body": "微创机器人-B(02252.HK)接获复牌指引-证券之星 证券之星",
+    "title": "微创机器人-B：股票继续暂停买卖 - 东方财富",
+    "body": "微创机器人-B：股票继续暂停买卖 东方财富",
     "src": "谷歌·微创机器人",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZFExS0V2cU1HTjByZ2lSU0FUMGF3a0NaTWs0RHAtV1l3dHJGM0JTU0RVNmlqNDZ1c0NvUllfWTRMS1F2Q0xNSlFDQy14OGpkSHZ6YUJ0MEZiYXZvMUE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsM2xZSnRvMjBncnc2cTBobWxrVFdNalZwZWxwU3k1THZlTUp3OFBFUmxuY21keXYxRDR1VktNT1M2X0FuZGk5bjJuVWZ2NnZwNFZkNkJuRjRRUkpNNi1HRA?oc=5",
     "isNew": false,
     "major": false
   },
   {
     "date": "2026.12.15",
     "cat": "company",
-    "title": "微创机器人-B：复牌指引及继续暂停买卖 - Moomoo",
-    "body": "微创机器人-B：复牌指引及继续暂停买卖 Moomoo",
+    "title": "微创机器人-B(02252.HK)接获复牌指引-证券之星 - 证券之星",
+    "body": "微创机器人-B(02252.HK)接获复牌指引-证券之星 证券之星",
     "src": "谷歌·微创机器人",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0Z2MEFBLXFsc1BabTlOamxXTFFtLXUtTmVyMjZLS0hsTXNNYmJMbjhTYjNGeUVLd1RuN0FiZWZNQ2NNV093Ul9pbzRpbnFPVHEtUkwxYU15Q3hxaWluT2wyeHFDZDk1OXpaaERDRzJYcDFIVFF1eFFVLWRlaDMwTXBOOWh0THNGQkRHazV6a3VocWk0U0ZNNkxId0VjQnpFWHNJUzFqUk9MM3QwWUVNQm02Yw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZFExS0V2cU1HTjByZ2lSU0FUMGF3a0NaTWs0RHAtV1l3dHJGM0JTU0RVNmlqNDZ1c0NvUllfWTRMS1F2Q0xNSlFDQy14OGpkSHZ6YUJ0MEZiYXZvMUE?oc=5",
     "isNew": false,
     "major": false
   },
@@ -1071,21 +1091,21 @@
   },
   {
     "date": "2026.12.01",
-    "cat": "policy",
-    "title": "恒生指数系列成份股变动：微创医疗(00853)等3股遭剔除 康诺亚-B(02162)等5股获纳入-证券之星 - 证券之星",
-    "body": "恒生指数系列成份股变动：微创医疗(00853)等3股遭剔除 康诺亚-B(02162)等5股获纳入-证券之星 证券之星",
+    "cat": "company",
+    "title": "微创机器人-B：有关复牌状况的季度更新及继续暂停买卖 - 富途牛牛",
+    "body": "微创机器人-B：有关复牌状况的季度更新及继续暂停买卖 富途牛牛",
     "src": "谷歌·微创机器人",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UeUNBaEMwSXlaS2dtRWoxT25xYXRydjM2ZS0zWFdwTVRoNVlIODFRNDJQNTRyUlhoempXVlVGdEQtMU5LUEZhUDRnWkdPQ0d4QmVzMTlwazhhRy00eVE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0RCajFSX1RLVEMwY255SzdscmJjVmJPNjh4S3YyTzExZXR0Z3drLUlLVjZvaUlLbzlIbXZIcUVtam96by1vX1BzYk5venNVOWthd2lHTFg0bDBFZ2JZakMzRE11U2ZkRnVILU8ycTNEeDItMnJYNFFfNFQ1MWJ5WWkwTGViYXc0akdvN1JjeGxZNXlabzNpQUpwSEg3Y1lpQU1veHJDb1E?oc=5",
     "isNew": false,
     "major": false
   },
   {
     "date": "2026.12.01",
-    "cat": "market",
-    "title": "微创机器人股份继续暂停买卖，中期业绩初步公告延期刊发 - 金融界",
-    "body": "微创机器人股份继续暂停买卖，中期业绩初步公告延期刊发 金融界",
+    "cat": "policy",
+    "title": "恒生指数系列成份股变动：微创医疗(00853)等3股遭剔除 康诺亚-B(02162)等5股获纳入-证券之星 - 证券之星",
+    "body": "恒生指数系列成份股变动：微创医疗(00853)等3股遭剔除 康诺亚-B(02162)等5股获纳入-证券之星 证券之星",
     "src": "谷歌·微创机器人",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfLUx4S2FOVHVDQzRYNWNnTmVzYjIySEhDWm5vcTZsRWQwc1daOWN3dmZoVkgxc2tpdzRtNEx0TWhHSE1JR1hRM2hOWlVVMUxpVEpWZVQ3NU5HbUlKN3JIb2xkUkxnV05mSHN2SFI5VVhrT3BS?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UeUNBaEMwSXlaS2dtRWoxT25xYXRydjM2ZS0zWFdwTVRoNVlIODFRNDJQNTRyUlhoempXVlVGdEQtMU5LUEZhUDRnWkdPQ0d4QmVzMTlwazhhRy00eVE?oc=5",
     "isNew": false,
     "major": false
   },
@@ -1266,36 +1286,6 @@
     "body": "北京手术机器人收费可医保报销 新浪财经",
     "src": "谷歌·手术机器人+医保",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zbGJsQUZNNmZ1TUF1NFFBTDV3Z1dESU1pYmNTcTlzeFhheldhV2R4R1NVd2FsVFRUWmFqMjZRWjlaeDZlbmZ5V1JuV2VoSG9KS2o0TUxiZDNaR0ozLVhOdm15MW5DYkNwZXN2RnRVWlhxWVUtdzFZcQ?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.27",
-    "cat": "market",
-    "title": "温州医生完成南疆首例儿童机器人手术 - 温州新闻网",
-    "body": "温州医生完成南疆首例儿童机器人手术 温州新闻网",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GbjBPMi1zbmRZSUdlRmVjTm9CV2o4d1pIS1hDLWVPbUJLU0NnV2NKeHYxQ1hsa1hiYjk3WHZ1Y3hIYWVWXzhkeHdESW9aODNPdjRZZC14ZTF4N0lBZExKeTdyRmlqQQ?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.27",
-    "cat": "market",
-    "title": "医院普通外科精准帮扶，填补高原胃癌机器人手术技术空白 - ByDrug",
-    "body": "医院普通外科精准帮扶，填补高原胃癌机器人手术技术空白 ByDrug",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuR2tkbURpYWFSbnVjQm1fVVRwYUtGV2xEc2o5QWJmQlp0SGpHQi1tREh2c1cxWnVFb0NlYV9LSkVjMUM0bE9tb3h4ODUxUEd6cVZhUVJiakl2MTRwSlE2ZEZMQTdSOGo0RUNLZ0hhSTRuZGM5Z1gtUHczbjEwZw?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.11.27",
-    "cat": "company",
-    "title": "港股快讯｜微创医疗、微创机器人-B将于11月27日从科技100指数剔除 - 手机新浪网",
-    "body": "港股快讯｜微创医疗、微创机器人-B将于11月27日从科技100指数剔除 手机新浪网",
-    "src": "谷歌·微创机器人",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1eXd5M0lteUFEaWRERV9ETHZ4NFRoWXk4YTU0U0Q4ck1BU2ptU09BVmxFNTdfU2lVYnJYYmo1NTVyejB2V3VpcFhZS3EtbmMyT1dkU2E5VTBzLTRKdzFJbHNScmg3VlBaUnNQSlFVRHoyQQ?oc=5",
     "isNew": false,
     "major": false
   }
