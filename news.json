@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026.12.31",
+    "cat": "market",
+    "title": "恒越研究精选混合调整微创机器人-B估值 - 财中社",
+    "body": "恒越研究精选混合调整微创机器人-B估值 财中社",
+    "src": "谷歌·微创机器人",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0czNHWmY2NXNIcXFVbXUwZW9qUnFuWDZJOHhud21Rb1F5M042TEhBbTJiYmZwdVd5TDFCdFQ2VHFRMXV4cDVoR0lZWVdWZHVSSnM0MUNCMVFTQ2pBNmFKeDFSMTY?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.30",
+    "cat": "market",
+    "title": "术锐股份IPO：产能闲置收入单一造血能力不足 股权激励浮盈百倍、研发逐年缩水 - 新浪财经_金融信息服务商",
+    "body": "术锐股份IPO：产能闲置收入单一造血能力不足 股权激励浮盈百倍、研发逐年缩水 新浪财经_金融信息服务商",
+    "src": "谷歌·单孔机器人",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ROTdUUVVnVXQxOHVBMTBRaVpGT01YS2ZzcjQyTDBqM29nSlhkcUpBbnVtbDlPYVZlaV85UjBkb0ZPdVBxSUloWW1NVVB6Mllpd2NfT1ZEcmFVcXZScHh3MEpwQ29rbFd2a093WmxaWXVZYk50aDVjM04xbUJMUWs?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.30",
+    "cat": "tech",
+    "title": "微创机器人-B公开手术器械及手术机器人专利_商业资讯 - 证券之星",
+    "body": "微创机器人-B公开手术器械及手术机器人专利_商业资讯 证券之星",
+    "src": "谷歌·微创机器人",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05bC15RWZuLUtTbXNDdjl5dFBISXV3RlZOY3Izak5qNFdvb1U0UU1kYWRZcXd1U0ZuZ2FzU29nVTRjXzVlYmNPQUxwMWNWaFdmZTAyMkpobHZIOVdEa045bA?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
     "date": "2026.12.30",
     "cat": "tech",
     "title": "首尔大学医院全球首创单孔机器人肺移植成功……仅需6厘米切口完成手术- 阿视亚经济 - 아시아경제",
@@ -102,10 +132,20 @@
   {
     "date": "2026.12.28",
     "cat": "company",
-    "title": "微创机器人-B(02252)：周承炎获选举为独立非执行董事_经济时评_财经 - 证券之星",
-    "body": "微创机器人-B(02252)：周承炎获选举为独立非执行董事_经济时评_财经 证券之星",
+    "title": "微创机器人-B(02252)：周承炎获选举为独立非执行董事 提供者 智通财经 - 英为财情 Investing.com",
+    "body": "微创机器人-B(02252)：周承炎获选举为独立非执行董事 提供者 智通财经 英为财情 Investing.com",
     "src": "谷歌·微创机器人",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xMGRDM09kOWF3cmx3VG9PeklVSEFXQVlzSXVKOUZycXpEdWZuX1JUWnIxcXlpSS00VjdqUzBfTVVBVXNrd2xfOWJzaFB6SEJKMGM0dnJYLVZNcVgxNFBUSA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43SmV1SHo3Um1weEVFMTFkTmVDaXcySzgxMEs0eDFSSVFlRG1zMGpHQ0wtRWNjNGpZT3BMOEhrN1ZzMFRNbjdUMnZzTDViNGhJU0ZiM0ZhVV9ZaXB5cFlpZ05TcURuTVM4QW9KUll5aU8?oc=5",
+    "isNew": true,
+    "major": false
+  },
+  {
+    "date": "2026.12.28",
+    "cat": "company",
+    "title": "精锋医疗－B(02675)股价下跌5.036%，现价港币$23.76 - AASTOCKS.com",
+    "body": "精锋医疗－B(02675)股价下跌5.036%，现价港币$23.76 AASTOCKS.com",
+    "src": "谷歌·精锋医疗",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yMzZVaTkwZlNkUkpOa2tlak1WRWFEUDRwa2wtUTZidFdHUzQ4VG5uQkUxWTlzdjR2Q0tiLWR4TVYwakhScFRqVUpqVmt5cXlTMDJPSElzUHJSc2RUMjVoSXMtc2twMFBlTFNySWp4b2R3bWM?oc=5",
     "isNew": true,
     "major": false
   },
@@ -176,7 +216,7 @@
     "body": "跨越160公里！医生在成都患者在江油 四川省人民医院完成首批远程机器人手术 搜狐网",
     "src": "谷歌·远程手术",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JTVhtR1VlVnlGNTFCVGwyUlg2VmE0NzNJbEsyOGQ5YjRCN1M2WWY3d2JrNU05d2IzR2hEWF9XSmU5QlBiYWFJbklJb2lyRjNNZ2JVbG9R?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -186,7 +226,7 @@
     "body": "重塑胃肠微创外科：中国原创单孔机器人的学术探索与临床创新 | 正心Ecosphere ByDrug",
     "src": "谷歌·单孔机器人",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kdWZNYXI3ZDBxYk5jZXBzTXN5cWR5SXRWb0Y4MGdJVUhfRHQ4MmpST2QzMWJ2ZG5DVE00UWsxVkQ5a3V4Y3NQMGJEdXFBTzBDcnBtQ1lpczk1aENRRjNmc1BLd1Y1dElrdlV6cDFld0NEUVk2NnlRNDBBc3Y0QQ?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -196,7 +236,7 @@
     "body": "看达芬奇手术机器人、体验超声检查、走进高压氧舱！柳州60名小学生沉浸式打卡，家长：收获满满，下次还来！时间就在…… 凤凰网",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tejEtS3R5Y3lJcXdZUWp4QW9PLWJad2tpamNWWlBMeXlkeTBEV2lGczU3U09EVi1YTVFzRHMwbUpFcHdlTWhWZFlwRDU?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -206,7 +246,7 @@
     "body": "复盘2026手术机器人 凤凰网财经",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1La1hzX1JQWW82dW5sZnAxeDB2cGtLX04zWmxUM0ZIZzhQZ0xqNF9IdE5WcXdmMjR3WGNLZFVIRWR4bk9hb2F0ZG9ITEU0dGZF?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -216,7 +256,7 @@
     "body": "朝鲜与俄罗斯扩大医疗合作，开设手术机器人课程 Cryptopolitan",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGc3RXk4eDlLNVgzQ3IyV2RTeHBHOEU4RURpRTJ3Z25uUFdCRzJRRUotRWpSNUZUcUFFYUVSUVRDMFNGa1hVeTluOTBfRVdzeTZHR0lZcjl0Znp2akVhUWtTWDF1dlI5ckRjU1VzNjFTbW9mdThKdDJrOUdMTTZ6VXhKUQ?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -226,7 +266,7 @@
     "body": "四川省人民医院成功实施首批次远程机器人手术 搜狐网",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeE9QWVBRem16Q3o3ZjAwQXFwRDRSVEVuUjlvV0V5WFQ1SlZBZ041ZnVURVdRb1RlMWJXUjVjWm9YeVdnSEVCRFpvd21zYmxoby12VjN1Mno3YmhSM2ZqbVRtNDd1bEJ1TmRUalFxTTdHRHhJYzVUc25CYkt2WW1Zelo4UzdhOVpm?oc=5",
-    "isNew": true,
+    "isNew": false,
     "major": false
   },
   {
@@ -291,16 +331,6 @@
   },
   {
     "date": "2026.12.23",
-    "cat": "company",
-    "title": "精锋医疗－B(02675)股价下跌5.072%，现价港币$25.08 - AASTOCKS.com",
-    "body": "精锋医疗－B(02675)股价下跌5.072%，现价港币$25.08 AASTOCKS.com",
-    "src": "谷歌·精锋医疗",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTndQVnhXdzlXTG94QWoxZy1ZRnp6d1ltSVRJTDF1RXlyWEhoSU1CZ0NDcElHOHQzckE1a2tjdFQtWkZ0eS1obFE5aEw0NENaR0NUTTBTbVByakJ4djV0ek1wdDFWS0J3WE1qcEhPR25NMUU1MmdnMFN4MVdocGgwa0oxX2RaOE0?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.12.23",
     "cat": "market",
     "title": "澳华内镜12月22日回应手术机器人话题：规划所列腹腔内窥镜手术系统不与公司ERCP手术机器人直接对应 - 证券之星",
     "body": "澳华内镜12月22日回应手术机器人话题：规划所列腹腔内窥镜手术系统不与公司ERCP手术机器人直接对应 证券之星",
@@ -316,6 +346,16 @@
     "body": "多款国产产品获批上市 手术机器人国产替代有望加速｜微研报 第一财经",
     "src": "谷歌·手术机器人",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMUdfTlBPUjRwbi1KcG5raDdiMUZER1MyRDV2ZWpoUDI3akpBVlAwaDB5OVpSbkFiOUVLVmxCNFotV0RrN1pTdnhkMDRfQTFoeUVrRw?oc=5",
+    "isNew": false,
+    "major": false
+  },
+  {
+    "date": "2026.12.22",
+    "cat": "market",
+    "title": "揭秘达芬奇手术，机器人不会自主独立完成手术 - QQ News",
+    "body": "揭秘达芬奇手术，机器人不会自主独立完成手术 QQ News",
+    "src": "谷歌·达芬奇手术",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2dTdGTklIc1FNbHNvVzZoTVliRk9CQ1VVOXpvM3VXcVp5RmhIeU9PZy1WVHVZRUhZdkdqOE1Ub19oaVdESHktejdLSVk5OHotU080aVpR?oc=5",
     "isNew": false,
     "major": false
   },
@@ -552,6 +592,16 @@
   {
     "date": "2026.12.18",
     "cat": "company",
+    "title": "港股异动| 精锋医疗-B(02675)再涨超5% 十五五腔镜手术机器人配额扩容机构看好公司全年净利扭亏 - 凤凰网",
+    "body": "港股异动| 精锋医疗-B(02675)再涨超5% 十五五腔镜手术机器人配额扩容机构看好公司全年净利扭亏 凤凰网",
+    "src": "谷歌·精锋医疗",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pMGpVRUl2cUI3TklfaURzY3pCdzIyTlNvU2R5eWYxSzdOYzk0UTZQcWxKLXZxTTk5WUQya0FOV3J2bFRVb3kzS3l2b3U?oc=5",
+    "isNew": false,
+    "major": false
+  },
+  {
+    "date": "2026.12.18",
+    "cat": "company",
     "title": "精锋医疗拟变更核数师，新任年度审计费用100万元至150万元 - 东方财富",
     "body": "精锋医疗拟变更核数师，新任年度审计费用100万元至150万元 东方财富",
     "src": "谷歌·精锋医疗",
@@ -566,16 +616,6 @@
     "body": "精锋医疗-B(02675)早盘涨超6% 东方财富",
     "src": "谷歌·精锋医疗",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zeUNZdXlxNVlGOFd1anNsUFhyTjQ3WnRXb29nd1ROQjJjWVlPbURBUm9hbHZicTAzanZ6TExiczRISVZUcks1RDhNeWNyRzBhUHRQaHllcWF3cDNIbjczdg?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.12.18",
-    "cat": "company",
-    "title": "港股异动| 精锋医疗-B(02675)再涨超5% 十五五腔镜手术机器人配额扩容机构看好公司全年净利扭亏提供者智通财经 - 英为财情 Investing.com",
-    "body": "港股异动| 精锋医疗-B(02675)再涨超5% 十五五腔镜手术机器人配额扩容机构看好公司全年净利扭亏提供者智通财经 英为财情 Investing.com",
-    "src": "谷歌·精锋医疗",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aWUhQSDBDbDdSdkMyMzlQT2k4YXY3Q1I2OEZJckJqZnhaVll0WVJTMklHb2x4TUNyWVI3d1JzZlE3UDZBcmZIeFp4ODhpekYyT0RWazBJQVRQYkliSHBsbVc0SzlETFFmTmJlYUZEQU4?oc=5",
     "isNew": false,
     "major": false
   },
@@ -636,6 +676,16 @@
     "body": "强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年 潮起网",
     "src": "谷歌·达芬奇手术",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3SlYtd2tfdF8xblNMX2taOTRwd1FtTjg2bGFhVDR2RG1pS1ZWRnplaW14WTlqd1YxR2VmQndwLWczQU91TnZKU2lkV25rQkYtRjVURzJlSXdLT2RoQlV2ZGR0cw?oc=5",
+    "isNew": false,
+    "major": false
+  },
+  {
+    "date": "2026.12.17",
+    "cat": "company",
+    "title": "港股异动| 精锋医疗-B(02675)现涨近7% “十五五”大型医用设备规划出炉腔镜手术机器人配置量大增提供者智通财经 - 英为财情 Investing.com",
+    "body": "港股异动| 精锋医疗-B(02675)现涨近7% “十五五”大型医用设备规划出炉腔镜手术机器人配置量大增提供者智通财经 英为财情 Investing.com",
+    "src": "谷歌·精锋医疗",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44ZmFaRU54R2tKRGZxaXc3MVZjdGxfcTEtT0FBTFF6MXNCNUhqRmZKM2p0eE5uOEJ0aC13NmFveFdrbFhUR3JpTWpNRzNibHNCS2kxQ3gxWi1ieUxnZEJWdVZrSFptaEZlNUhOdUYzX3Y?oc=5",
     "isNew": false,
     "major": false
   },
@@ -1276,56 +1326,6 @@
     "body": "浙江集中完成多台远程机器人手术，跨度从跨省到跨国、跨洲 Sohu",
     "src": "谷歌·远程手术",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kOXVpQkNkSGdVam1zX1pHRnpXdmlfcnozTzZuTWItZmp2OUItQVRfWW9kak52bnU4U2VOenpLcC1Sal9XZkgwc2tqS3gtLWxRY1dGSlh3?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.12.04",
-    "cat": "company",
-    "title": "上交所：将应星控股等调入港股通标的微创医疗等调出｜长桥证券 - Longbridge",
-    "body": "上交所：将应星控股等调入港股通标的微创医疗等调出｜长桥证券 Longbridge",
-    "src": "谷歌·微创机器人",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fdmhycVNpWnF5TEtIX2JXdzJqNkJNTjF0UWZmN2Vld2xfeUJqbFNKazRjV0tUYXFCZVJDVm5aWnhEU3RPYkh5eWZkRnFoNV9fWVNnbTFB?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.12.04",
-    "cat": "market",
-    "title": "从温特图尔到伦敦：术锐以颠覆性原创技术践行全球微创外科新标准_行业动态 - 投资界",
-    "body": "从温特图尔到伦敦：术锐以颠覆性原创技术践行全球微创外科新标准_行业动态 投资界",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80QzBUenZtTjlZc3dZdmpqZVpmcVRIY2F0V2pUNlQxa2RsaE5IRmtmWldPbllFdkwzSm1oSXFFRDZoZjdobFpvMzNzS2hyQzlWM0RDVzh3cXo?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.12.04",
-    "cat": "global",
-    "title": "天智航骨科机器人过FDA进军美国市场 - Sohu",
-    "body": "天智航骨科机器人过FDA进军美国市场 Sohu",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGpQZlFPTlFEZjdxeGpoUkluZzhybm5ubkNjYk94c3NZV0YzdVNIczdNNVVfbWJjZFZuSmNwcm9zbm5lTU5IbFNySW5vQkxkTHdBclRBUmptbDB6V1VrZVBFWU0ya2x6b0c3UVpuclhOQ1ptZ0M3R3BnVVlsZXBJZnNqV2s0VFRK?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.12.03",
-    "cat": "global",
-    "title": "天智航：骨科手术机器人通过美国FDA 510(k)审查 - Sohu",
-    "body": "天智航：骨科手术机器人通过美国FDA 510(k)审查 Sohu",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckppc2VxbUctWFFqRzNMS0xjRmlBcTN0ZEI3eXdtcld0US1wY0Nud0RiWEtoMUJ2SkQ2ekZ0Y29ib2k2ZEwtNmZZTXV2cWNEOWNiODExN2FRUFlSaWJkNnUxS3duZVdGajJHOUxiaXhsNmY1T1V4Z1I4Z3FWOFZTa2hMcDdQSEo1?oc=5",
-    "isNew": false,
-    "major": false
-  },
-  {
-    "date": "2026.12.03",
-    "cat": "market",
-    "title": "49%增速背后：北京手术机器人正在跑通全国首个商业化样本 - Sohu",
-    "body": "49%增速背后：北京手术机器人正在跑通全国首个商业化样本 Sohu",
-    "src": "谷歌·手术机器人",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRkI3eFRvVGszWlFpYUxrVUxxbm5fcEl3c0JwWjJjaW11ZmlacG5CYjM3VGNBdWpCbVlOcVVQRTlvOUxKTUd4TEE1V25NV0pTY0NQWDdDVW9DSUl6VnB4S0RmZThJMS1oeUoyMFRKLTVWT21FeDQ2bExSbjdwV041U1NnSHFFTmVh?oc=5",
     "isNew": false,
     "major": false
   }
